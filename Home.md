@@ -1,28 +1,4 @@
-# Contents
-
-## Part 1: Overview
-
-### What is the Active Directory Provider?
-
-### Who should read this document?
-
-### Prerequisites
-
-## Part 2: Installation
-
-### Installing the Active Directory Provider
-
-## Part 3: Configuration
-
-### Setting Up the Active Directory Provider in DotNetNuke
-
-### IIS Settings 6.x and below
-
-### IIS Settings IIS 7.x Classic Pipeline Mode Setup
-
-### IIS Settings IIS 7.x Integrated Pipeline Mode Setup
-
-## Part 4: Additional Information And Gotchas
+# Getting up and running with DNN.ActiveDirectory
 
 ## Part 1: Overview
 
