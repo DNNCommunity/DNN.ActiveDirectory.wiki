@@ -48,6 +48,8 @@ To fully benefit from this document, you should have an understanding of the Dot
 * Auto-login IP Address – If left blank then the provider will try to login all visitors to the site. However, if you know the range of IP addresses or specific IP addresses that you want to be automatically logged in you can enter them here. Multiple IP address, ranges, etc. can be used as long as they are separated by a semi-colon (;). An example string would be “192.168.1.100 – 192.168.1.200; 192.168.1.1;”
 192.168.1.100 – 192.168.1.200 – Any IP addresses including and between 192.168.1.100 and 192.168.1.200 will be automatically logged in.
 192.168.1.1 – Only the computer with that IP address will be automatically logged in.
+**Please note under gotchas if trying to use auto-login on the local server!
+
 Click on the Update Setting link.
 The results of your settings will appear above the Enabled checkbox
 
@@ -100,4 +102,4 @@ More information on why these commands are needed can be found here.
 When running Server 2008 it appears that the user account you use for impersonation also needs to be an administrator on the server. Some have found that disabling UAC on the server negates this requirement but you mileage may vary. This requirement doesn’t appear in Server 2008 R2.
 Some additional links from the forum: Server 2008/IIS 7 Issues, Using DNN with Windows Server 2008 R2 w/AD Authentication. And from the DotNetNuke Wiki: Setting up mixed authentication****
 
-When using auto-login, if you experience 401 not authorized or an authentication popup box when browsing to the site from the local server.  Microsoft has a security check for loopbacks.  This happens when you browse to a site from the server in which the site resides using a host name other than the original host name.  Fixing this is outside the scope of this module but you can find the workaround [here]([https://support.microsoft.com/en-us/help/896861/you-receive-error-401-1-when-you-browse-a-web-site-that-uses-integrate](url)).  This affects a lot of users that may be testing/developing from their local machine.  This problem should not present if browsing to a site on a remote server.
+When using auto-login, if you experience 401 not authorized or an authentication popup box when browsing to the site from the local server.  Microsoft has a security check for loopbacks.  This happens when you browse to a site from the server in which the site resides using a host name other than the original host name.  Fixing this is outside the scope of this module but you can find the workaround [here]([https://support.microsoft.com/en-us/help/896861/you-receive-error-401-1-when-you-browse-a-web-site-that-uses-integrate](url)).  This affects a lot of users that may be testing/developing from their local machine.  This problem should not be present if browsing to a site on a remote server.
