@@ -38,7 +38,7 @@ To fully benefit from this document, you should have an understanding of the Dot
 * Hide Login Controls – Will hide the Windows Login tab from the Login screen. This can be useful if you find your users are confused as to which option they should chose or if you’ve provided a direct link to <DNN_INSTALL>/DesktopModules/AuthenticationServices/ActiveDirectory/WindowsSignin.aspx elsewhere on your site for Intranet users.
 * Synchronize Role – Synchronizes a user’s DotNetNuke Security Roles with their Active Directory roles when they login.
 * Synchronize Photo - Active Directory stores a binary thumbnail photo of each user. Enabling this option will sync this photo to DNN and use it for the profile picture
-* Enable Auto-Login - Enable this option if you want users to automatically be logged in to the portal with their current Microsoft credentials.  This feature can be limited by IP using the Auto Login IP Address field.
+* Enable Auto-Login - Enable this option if you want users to automatically be logged in to the portal with their current active directory credentials.  This feature can be limited by IP using the Auto Login IP Address field.
 * Do Not Automatically Create Users – Active Directory users will not be able to log into the portal until their accounts have been manually created.
 * Provider – Currently only ADSIAuthenticationProvider is available for Active Directory.
 * Authentication Type - Default is delegation and works for most setups.
