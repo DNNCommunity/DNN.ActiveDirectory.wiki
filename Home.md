@@ -37,6 +37,8 @@ To fully benefit from this document, you should have an understanding of the Dot
 * Enabled – Enables the provider on the portal when checked.
 * Hide Login Controls – Will hide the Windows Login tab from the Login screen. This can be useful if you find your users are confused as to which option they should chose or if you’ve provided a direct link to <DNN_INSTALL>/DesktopModules/AuthenticationServices/ActiveDirectory/WindowsSignin.aspx elsewhere on your site for Intranet users.
 * Synchronize Role – Synchronizes a user’s DotNetNuke Security Roles with their Active Directory roles when they login.
+* Synchronize Photo - Active Directory stores a binary thumbnail photo of each user. Enabling this option will sync this photo to DNN and use it for the profile picture
+* Enable Auto-Login - Enable this option if you want users to automatically be logged in to the portal with their current Microsoft credentials.  This feature can be limited by IP using the Auto Login IP Address field.
 * Do Not Automatically Create Users – Active Directory users will not be able to log into the portal until their accounts have been manually created.
 * Provider – Currently only ADSIAuthenticationProvider is available for Active Directory.
 * Authentication Type - Default is delegation and works for most setups.
@@ -45,7 +47,7 @@ To fully benefit from this document, you should have an understanding of the Dot
 * Password and Confirm Password - Enter the password for the user you entered under User Name.
 * Default Domain – Enter the default domain that the users will belong to. This way they can log in with just their username rather than having to use DOMAIN\Username when manually logging in.
 * Email Domain - Enter the email domain to be used for users that do not have email addresses listed in the Active Directory.
-* Auto-login IP Address – If left blank then the provider will try to login all visitors to the site. However, if you know the range of IP addresses or specific IP addresses that you want to be automatically logged in you can enter them here. Multiple IP address, ranges, etc. can be used as long as they are separated by a semi-colon (;). An example string would be “192.168.1.100 – 192.168.1.200; 192.168.1.1;”
+* Auto-login IP Address – Only used if Enable Auto-Login is checked.  If left blank then the provider will try to auto login all visitors to the site. However, if you know the range of IP addresses or specific IP addresses that you want to be automatically logged in you can enter them here. Multiple IP address, ranges, etc. can be used as long as they are separated by a semi-colon (;). An example string would be “192.168.1.100 – 192.168.1.200; 192.168.1.1;”
 192.168.1.100 – 192.168.1.200 – Any IP addresses including and between 192.168.1.100 and 192.168.1.200 will be automatically logged in.
 192.168.1.1 – Only the computer with that IP address will be automatically logged in.
 **Please note under gotchas if trying to use auto-login on the local server!
