@@ -47,6 +47,11 @@ To fully benefit from this document, you should have an understanding of the Dot
 * Password and Confirm Password - Enter the password for the user you entered under User Name.
 * Default Domain – Enter the default domain that the users will belong to. This way they can log in with just their username rather than having to use DOMAIN\Username when manually logging in.
 * Email Domain - Enter the email domain to be used for users that do not have email addresses listed in the Active Directory.
+* Use Group Membership (version 8 and above) - Turns on the ability to allow or deny users log in based on AD group membership.
+* * No, do not use group membership - Disabled. The provider will not look at group membership during log in. Any groups in list will be ignored.
+* * Allow only members of the listed groups to log in - If a user's credentials are successful, the provider will then look to see if the user is a member of any group listed in the Group List field. If they are, they will be authenticated and allowed to log in.
+* * Do not allow members of the listed groups to log in - If a user's credentials are successful, the provider will then look to see if the user is a member of any group listed in the Group List field. If they are, they will be denied authentication and not allowed to log in.
+* Group List (version 8 and above) - Group list used by the Use Group Membership setting. If Use Group Membership is disabled, any groups listed here are ignored. Groups should be listed by name exactly as they are in AD and multiple groups should be separated by a semi-colon.
 * Auto-login IP Address – Only used if Enable Auto-Login is checked.  If left blank then the provider will try to auto login all visitors to the site. However, if you know the range of IP addresses or specific IP addresses that you want to be automatically logged in you can enter them here. Multiple IP address, ranges, etc. can be used as long as they are separated by a semi-colon (;). An example string would be “192.168.1.100 – 192.168.1.200; 192.168.1.1;”
 192.168.1.100 – 192.168.1.200 – Any IP addresses including and between 192.168.1.100 and 192.168.1.200 will be automatically logged in.
 192.168.1.1 – Only the computer with that IP address will be automatically logged in.
