@@ -4,15 +4,15 @@
 
 ### What is the Active Directory Provider?
 
-The Active Directory Provider is a DotNetNuke login control that communicates with a company’s Active Directory to allow company employees to login to a DotNetNuke intranet installation using their Windows login credentials.
+The Active Directory Provider is a DNN (formerly DotNetNuke) login control that communicates with a company’s Active Directory to allow company employees to login to a DNN intranet installation using their Windows login credentials.
 
 ### Who should read this document?
 
-This document is targeted towards DotNetNuke administrators who are interested in installing and using AD Provider on their company’s DotNetNuke intranet/extranet web site.
+This document is targeted towards DNN administrators who are interested in installing and using AD Provider on their company’s DNN intranet/extranet web site.
 
 ### Prerequisites
 
-To fully benefit from this document, you should have an understanding of the DotNetNuke portal product (http://www.dotnetnuke.com) including DNN security concepts and have basic knowledge of topics such as installing and configuring DNN modules and Administrative functions such as the File Manager, User Accounts and Security Roles.
+To fully benefit from this document, you should have an understanding of DNN platform (https://dnncommunity.org/) including DNN security concepts and have basic knowledge of topics such as installing and configuring DNN modules and Administrative functions such as the File Manager, User Accounts and Security Roles.
 
 ## Part 2: Installation
 
@@ -21,14 +21,14 @@ To fully benefit from this document, you should have an understanding of the Dot
 1. Log into your portal using an account with Host credentials.
 2. Select Extensions from the Host menu items.
 3. Select Install Extension Wizard.
-4. Browse to the location on your computer that you saved the AD Provider .zip fileand click “Next”.
+4. Browse to the location on your computer that you saved the AD Provider .zip file and click “Next”.
 5. Read the accompanying license and check “Accept License” if you agree with it.
-6. Click “Next”. This will start the DotNetNuke Package Assembly Installer process.
-7. The DotNetNuke Package Assembly Installer will display a list of messages to indicate success or any failures as it uploads and installs the provider. If you encounter any errors during the installation process please check the Active Directory Provider forum on the DNN site. It’s possible that the error is already known to exist and remedies for the error will be listed. If the error does not exist then please post the error on the forum and someone will reply to you as soon as possible.
+6. Click “Next”. This will start the DNN Package Assembly Installer process.
+7. The DNN Package Assembly Installer will display a list of messages to indicate success or any failures as it uploads and installs the provider. If you encounter any errors during the installation process please check the Active Directory Provider forum on the DNN site. It’s possible that the error is already known to exist and remedies for the error will be listed. If the error does not exist then please post the error on the forum and someone will reply to you as soon as possible.
 
 ## Part 3: Configuration
 
-### Setting Up the Active Directory Provider in DotNetNuke
+### Setting Up the Active Directory Provider in DNN
 
 1. Log into your portal using an account with Admin credentials.
 2. Select Extensions from the Admin menu items, expand the Authentication Systems section, and click the pencil beside DNN_ActiveDirectoryAuthentication.
@@ -36,7 +36,7 @@ To fully benefit from this document, you should have an understanding of the Dot
 
 * Enabled – Enables the provider on the portal when checked.
 * Hide Login Controls – Will hide the Windows Login tab from the Login screen. This can be useful if you find your users are confused as to which option they should chose or if you’ve provided a direct link to <DNN_INSTALL>/DesktopModules/AuthenticationServices/ActiveDirectory/WindowsSignin.aspx elsewhere on your site for Intranet users.
-* Synchronize Role – Synchronizes a user’s DotNetNuke Security Roles with their Active Directory roles when they login.
+* Synchronize Role – Synchronizes a user’s DNN Security Roles with their Active Directory roles when they login.
 * Synchronize Photo - Active Directory stores a binary thumbnail photo of each user. Enabling this option will sync this photo to DNN and use it for the profile picture
 * Enable Auto-Login - Enable this option if you want users to automatically be logged in to the portal with their current active directory credentials.  This feature can be limited by IP using the Auto Login IP Address field.
 * Do Not Automatically Create Users – Active Directory users will not be able to log into the portal until their accounts have been manually created.
@@ -107,7 +107,7 @@ More information on why these commands are needed can be found here.
 ## Part 4: Additional Information And Gotchas
 
 When running Server 2008 it appears that the user account you use for impersonation also needs to be an administrator on the server. Some have found that disabling UAC on the server negates this requirement but you mileage may vary. This requirement doesn’t appear in Server 2008 R2.
-Some additional links from the forum: Server 2008/IIS 7 Issues, Using DNN with Windows Server 2008 R2 w/AD Authentication. And from the DotNetNuke Wiki: Setting up mixed authentication****
+Some additional links from the forum: Server 2008/IIS 7 Issues, Using DNN with Windows Server 2008 R2 w/AD Authentication. And from the DNN Wiki: Setting up mixed authentication****
 
 When using auto-login, if you experience 401 not authorized or an authentication popup box when browsing to the site from the local server.  Microsoft has a security check for loopbacks.  This happens when you browse to a site from the server in which the site resides using a host name other than the original host name.  Fixing this is outside the scope of this module but you can find the workaround [here](https://support.microsoft.com/en-us/help/896861/you-receive-error-401-1-when-you-browse-a-web-site-that-uses-integrate).  This affects a lot of users that may be testing/developing from their local machine.  This problem should not be present if browsing to a site on a remote server.
 
